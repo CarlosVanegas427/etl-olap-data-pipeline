@@ -49,4 +49,4 @@ py main.py
 
 **Carlos Fernando Vanegas Alfonso**  
 *Ingeniero de Datos & Especialista en Automatización e Inteligencia Artificial*  
-[LinkedIn](https://linkedin.com/in/carlos-vanegas) | [GitHub](https://github.com/CarlosVanegas427)
+[LinkedIn](https://www.linkedin.com/in/carlos-vanegas-0a2897218/) | [GitHub](https://github.com/CarlosVanegas427)
